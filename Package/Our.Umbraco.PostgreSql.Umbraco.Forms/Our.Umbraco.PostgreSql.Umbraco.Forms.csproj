@@ -13,7 +13,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Our.Umbraco.PostgreSql.Umbraco.License" Version="[19.0.0-rc,19.1.0)" />
+    <PackageReference Include="Our.Umbraco.PostgreSql.Umbraco.License" Version="19.0.0-rc2" />
     <PackageReference Include="Umbraco.Forms.Core.Providers" Version="[19.0.0-beta,19.1.0)" />
   </ItemGroup>
 
