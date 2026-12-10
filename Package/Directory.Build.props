@@ -2,7 +2,7 @@
 <Project>
 	<PropertyGroup>
 		<TargetFramework>net11.0</TargetFramework>
-		<VersionPrefix>19.0.0</VersionPrefix>
+		<VersionPrefix>19.0.1</VersionPrefix>
 		<PreReleaseSuffix></PreReleaseSuffix>
 		<AssemblyVersion>$(VersionPrefix)</AssemblyVersion>
 		<FileVersion>$(VersionPrefix)</FileVersion>
@@ -28,8 +28,8 @@
 	
 	<ItemGroup>
 		<None Include="..\postgresql.png" Pack="true" PackagePath=""/>
-		<None Include="..\LICENSE" Pack="true" PackagePath=""/>
-		<None Include="..\readme.md" Pack="true" PackagePath=""/>
+		<None Include="..\..\LICENSE" Pack="true" PackagePath=""/>
+		<None Include="..\..\readme.md" Pack="true" PackagePath=""/>
 	</ItemGroup>
 
 	<!-- Synchronize Umbraco Package Version build task from Directory.Build.props to umbraco-package.json -->
