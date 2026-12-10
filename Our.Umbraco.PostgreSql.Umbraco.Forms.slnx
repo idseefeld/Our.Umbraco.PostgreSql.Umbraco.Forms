@@ -5,7 +5,6 @@
     <Project Path="NPoco/src/NPoco/NPoco.csproj" />
   </Folder>
   <Folder Name="/Package/">
-    <File Path="umbraco-marketplace.json" />
     <Project Path="Package/Our.Umbraco.PostgreSql.Umbraco.Forms/Our.Umbraco.PostgreSql.Umbraco.Forms.csproj" />
   </Folder>
   <Folder Name="/Solution Items/">
