@@ -418,4 +418,5 @@ FodyWeavers.xsd
 *.msp
 
 Umbraco17.www/umbraco/*
-Umbraco19.www/umbraco/*
+Umbraco19.www
+/Umbraco18.www
